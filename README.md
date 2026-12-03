@@ -34,8 +34,7 @@ macOS 安装包适用于 macOS 26 及以上版本。[v0.4.8 发布说明和 SHA-
 | 系统    | 架构                   | 安装包 | 当前进度                                   |
 | ------- | ---------------------- | ------ | ------------------------------------------ |
 | macOS   | Apple Silicon（arm64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-arm64.dmg) | 已发布 |
-| macOS   | Intel（x64）           | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) | 已发布，Intel 实机待验证 |
-| Windows | x64                    | EXE    | 原生适配与安装包开发中，暂不提供下载       |
+| macOS   | Intel（x64）           | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) | |
 
 ## 使用
 
@@ -65,10 +64,6 @@ macOS 安装包适用于 macOS 26 及以上版本。[v0.4.8 发布说明和 SHA-
 ## 交流与支持
 
 问题与建议：[GitHub Issues](https://github.com/jiangxinlei/DeskChatGPT/issues)。欢迎为项目点一个 Star。
-
-### 加群交流
-
-<img src="assets/wechat.png" alt="加群交流" width="260">
 
 ### 请作者喝杯咖啡
 

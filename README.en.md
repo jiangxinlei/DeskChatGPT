@@ -34,8 +34,7 @@ The macOS installers require macOS 26 or later. [v0.4.8 release notes and SHA-25
 | Platform | Architecture          | Package | Progress                                                                 |
 | -------- | --------------------- | ------- | ------------------------------------------------------------------------ |
 | macOS    | Apple Silicon (arm64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-arm64.dmg) | Published |
-| macOS    | Intel (x64)           | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) | Published. Testing on an Intel Mac is pending. |
-| Windows  | x64                   | EXE     | Native implementation and installer in development; not downloadable yet |
+| macOS    | Intel (x64)           | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) | |
 
 ## Usage
 
