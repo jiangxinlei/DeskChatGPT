@@ -1,8 +1,10 @@
 [
     {
-        "id": "preview-tools",
-        "title": "广告位一 · 广告位招租",
-        "kind": "placeholder"
+        "id": "canofold",
+        "title": "Canofold",
+        "kind": "campaign",
+        "url": "https://canofold.dev/",
+        "image_url": "https://raw.githubusercontent.com/jiangxinlei/DeskChatGPT/main/assets/ads/canofold.webp"
     },
     {
         "id": "preview-ideas",
