@@ -4,6 +4,8 @@
 
 # DeskChatGPT
 
+[简体中文](README.md) · **English**
+
 DeskChatGPT is a tool for running local tasks on your Mac from ChatGPT. You converse in Chat or Dot, and DeskChatGPT carries out authorized tasks on the Mac you choose, including reading and writing files, running commands, and interacting with webpages and the desktop.
 
 [![Latest release](https://img.shields.io/github/v/release/jiangxinlei/DeskChatGPT?style=flat-square&color=orange)](https://github.com/jiangxinlei/DeskChatGPT/releases/latest)
@@ -31,10 +33,10 @@ DeskChatGPT is a tool for running local tasks on your Mac from ChatGPT. You conv
 
 The macOS installers require macOS 26 or later. [v0.4.8 release notes and SHA-256 checksums](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.8)
 
-| Platform | Architecture          | Package | Progress                                                                 |
-| -------- | --------------------- | ------- | ------------------------------------------------------------------------ |
-| macOS    | Apple Silicon (arm64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-arm64.dmg) | Published |
-| macOS    | Intel (x64)           | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) | |
+| Platform | Architecture | Package |
+| --- | --- | --- |
+| macOS | Apple Silicon (arm64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-arm64.dmg) |
+| macOS | Intel (x64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) |
 
 ## Usage
 

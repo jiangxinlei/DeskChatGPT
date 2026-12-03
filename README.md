@@ -4,6 +4,8 @@
 
 # DeskChatGPT
 
+**简体中文** · [English](README.en.md)
+
 DeskChatGPT 是 ChatGPT 的 Mac 本机执行工具。你在 ChatGPT 的 Chat 或 Dot 中对话，DeskChatGPT 在你选定的 Mac 上执行已授权的任务，包括读写文件、运行命令、操作网页和桌面。
 
 [![最新版本](https://img.shields.io/github/v/release/jiangxinlei/DeskChatGPT?style=flat-square&color=orange)](https://github.com/jiangxinlei/DeskChatGPT/releases/latest)
@@ -31,10 +33,10 @@ DeskChatGPT 是 ChatGPT 的 Mac 本机执行工具。你在 ChatGPT 的 Chat 或
 
 macOS 安装包适用于 macOS 26 及以上版本。[v0.4.8 发布说明和 SHA-256 校验文件](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.8)
 
-| 系统    | 架构                   | 安装包 | 当前进度                                   |
-| ------- | ---------------------- | ------ | ------------------------------------------ |
-| macOS   | Apple Silicon（arm64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-arm64.dmg) | 已发布 |
-| macOS   | Intel（x64）           | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) | |
+| 系统 | 架构 | 安装包 |
+| --- | --- | --- |
+| macOS | Apple Silicon（arm64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-arm64.dmg) |
+| macOS | Intel（x64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) |
 
 ## 使用
 
