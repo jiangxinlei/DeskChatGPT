@@ -1,5 +1,9 @@
 # Frequently asked questions
 
+## Does the Tunnel use the macOS system proxy?
+
+Starting in v0.4.8, the Tunnel checks the macOS proxy selection for OpenAI when it connects or reconnects. It supports direct connections and manually configured HTTP CONNECT proxies, including the macOS Secure Web Proxy setting. PAC, auto-discovery, and SOCKS as the preferred proxy are unsupported. If the connection fails, copy the diagnostic summary in Connection Settings to check the control-plane network mode.
+
 ## The Mac says Connected, but ChatGPT cannot call DeskChatGPT
 
 Confirm the ChatGPT workspace, custom MCP tool, and Tunnel ID match. Refresh the tool in Plugin settings and start a new Chat conversation. When disconnected, copy local diagnostics without including a runtime key.

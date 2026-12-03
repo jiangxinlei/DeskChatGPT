@@ -1,5 +1,16 @@
 # 更新日志
 
+## [v0.4.8](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.8)
+
+### 修复
+
+- Tunnel 启动及重连时，自动读取 macOS 为 OpenAI 控制面选择的代理。支持直连及手动配置的 HTTP CONNECT 代理。
+- 连接诊断摘要会显示控制面使用系统代理还是直连，并提示解析失败或不受支持的代理配置。
+
+### 安装包
+
+- 提供 macOS 26 及以上的 Apple 芯片版和 Intel 版 DMG、SHA-256 校验文件、中英文 EULA 和第三方组件许可证。两份安装包均使用本机证书签名，未经 Apple 公证。
+
 ## [v0.4.7](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.7)
 
 ### 修复
