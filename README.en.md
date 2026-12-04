@@ -26,23 +26,23 @@ DeskChatGPT is a tool for running local tasks on your Mac from ChatGPT. You conv
 - **Terminal and Git:** Run commands, builds, and tests, inspect task output and status, and stop running tasks. Protected execution is the default. Native execution for tools such as SwiftPM and Xcode requires confirmation on your Mac.
 - **Isolated browser:** Open and inspect websites, interact with pages, fill forms, and capture screenshots.
 - **Desktop control:** List and open apps, capture screens, and interact with windows using macOS permissions.
-- **Flexible permissions:** Choose read-only, per-change approval, or direct read/write for folders. Grant Terminal, browser, and desktop access separately.
+- **Flexible permissions:** Set folders to read-only or direct read/write. Grant Terminal, browser, and desktop access separately.
 - **Activity history:** Review task states, file changes, and execution receipts.
 
 ## Download
 
-The macOS installers require macOS 26 or later. [v0.4.8 release notes and SHA-256 checksums](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.8)
+The macOS installers require macOS 26 or later. [v0.4.9 release notes and SHA-256 checksums](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.9)
 
 | Platform | Architecture | Package |
 | --- | --- | --- |
-| macOS | Apple Silicon (arm64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-arm64.dmg) |
-| macOS | Intel (x64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.8/DeskChatGPT-0.4.8-macos-x64.dmg) |
+| macOS | Apple Silicon (arm64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.9/DeskChatGPT-0.4.9-macos-arm64.dmg) |
+| macOS | Intel (x64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.9/DeskChatGPT-0.4.9-macos-x64.dmg) |
 
 ## Usage
 
 1. Create a private Tunnel on OpenAI Platform and connect this Mac in DeskChatGPT.
 2. Add the corresponding custom MCP tool to your ChatGPT workspace.
-3. Grant the folders you need in Workbench. Start with **read-only** access.
+3. Grant the folders you need in Workbench. New folders have direct read/write access by default. Use **Manage permissions** to turn off write access.
 4. In Chat, use `@` to select DeskChatGPT. In Dot, use the DeskChatGPT tool configured in your workspace. Start by reading a file in an authorized folder.
 
 See [Getting started](docs/en/start.md) for step-by-step instructions.
