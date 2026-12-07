@@ -24,7 +24,8 @@ DeskChatGPT is a tool for running local tasks on your Mac from ChatGPT. You conv
 - **Chat and Dot:** Set up DeskChatGPT in your ChatGPT workspace and use its authorized local tools in either mode.
 - **Files and projects:** Browse folders, search and read files, create, edit, move, delete, and perform batch changes with review and supported recovery.
 - **Terminal and Git:** Run commands, builds, and tests, inspect task output and status, and stop running tasks. Protected execution is the default. Native execution for tools such as SwiftPM and Xcode requires confirmation on your Mac.
-- **Browser control:** Open an isolated browser or use the Chrome extension to switch between authorized tabs you are already signed in to, read pages, click, type, and capture screenshots.
+- **Isolated browser:** Open a fresh browsing session with its own cookies and sign-in state. No extension is required.
+- **Chrome extension (new in v0.5.0):** Work in tabs you already have open and authorize in your usual Chrome session, including signed-in tabs. Switch tabs, read, click, type, navigate within the same origin, and capture screenshots.
 - **Desktop control:** List and open apps, capture screens, and interact with windows using macOS permissions.
 - **Flexible permissions:** Set folders to read-only or direct read/write. Grant Terminal, browser, and desktop access separately.
 - **Activity history:** Review task states, file changes, and execution receipts.

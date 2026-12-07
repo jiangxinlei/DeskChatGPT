@@ -42,7 +42,9 @@
 
 ## 安装 Chrome 扩展
 
-需要 DeskChatGPT v0.5.0 或更新版本，以及 Chrome 116 或更新版本。
+DeskChatGPT 的独立浏览器会打开新会话，使用独立的 Cookie 和登录状态，无需安装扩展。v0.5.0 新增的 Chrome 扩展用于操作你日常 Chrome 中已有的标签页，并沿用该标签页的登录状态。
+
+安装扩展需要 DeskChatGPT v0.5.0 或更新版本，以及 Chrome 116 或更新版本。
 
 1. 在 [v0.5.0 发布页](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0) 下载 `DeskChatGPT-Browser-0.3.0.zip`，解压到固定位置。
 2. 在 DeskChatGPT 的「连接设置」打开「安装 Chrome 扩展」，点「注册本机连接」，并确认该连接的「浏览器」权限已开启。

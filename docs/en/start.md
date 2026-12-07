@@ -42,7 +42,9 @@ See [Permissions and security](safety.md) and [Data and privacy](privacy.md) for
 
 ## Install the Chrome extension
 
-You need DeskChatGPT v0.5.0 or later and Chrome 116 or later.
+DeskChatGPT’s isolated browser starts a fresh session with its own cookies and sign-in state and works without the extension. The Chrome extension introduced in v0.5.0 works with existing tabs in your usual Chrome session and uses their current sign-in state.
+
+To install the extension, you need DeskChatGPT v0.5.0 or later and Chrome 116 or later.
 
 1. Download `DeskChatGPT-Browser-0.3.0.zip` from the [v0.5.0 release](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0) and extract it to a folder you can keep.
 2. In DeskChatGPT, open **Connection settings → Install Chrome extension**, choose **Register local connection**, and make sure **Browser** access is enabled for that connection.
