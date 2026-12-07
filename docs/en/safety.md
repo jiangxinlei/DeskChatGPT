@@ -1,11 +1,13 @@
 # Permissions and security
 
-## Choose folder permissions
+## Folder permissions
+
+Adding a folder requires confirmation on your Mac. New folders have direct read/write access by default. Existing folders keep their permissions, including per-change approval for folders granted under the earlier policy.
 
 | Mode                     | Meaning                                                                                            |
 | ------------------------ | -------------------------------------------------------------------------------------------------- |
 | Read only                | List, search, and read only within the authorized folder and its children                          |
-| Read/write with approval | Prepare a change plan; inspect and approve each write on your Mac                                  |
+| Read/write with approval (existing grants) | Prepare a change plan; inspect and approve each write on your Mac                                  |
 | Direct read/write        | Create, update, move, or delete within the authorized folder without an individual approval dialog |
 
 **Grant only the directories required for the task.** Changing or revoking a grant invalidates unexecuted related plans. The model cannot extend its own privileges.

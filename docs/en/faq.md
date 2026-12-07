@@ -10,7 +10,7 @@ Confirm the ChatGPT workspace, custom MCP tool, and Tunnel ID match. Refresh the
 
 ## I cannot read a file or write to a folder
 
-Verify that the folder is granted to the current connection. Read-only access does not allow writes. Per-change approval requires you to approve a plan on the Mac. Expired plans must be recreated after rereading the file.
+Verify that the folder is granted to the current connection, then check write access in **Workbench → Manage permissions**. New folders have direct read/write access by default. If a folder retains per-change approval from an earlier version, approve the change plan on your Mac. If the plan has expired, reread the file before creating a new one.
 
 ## Why does recovery report a conflict?
 

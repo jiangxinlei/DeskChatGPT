@@ -2,7 +2,7 @@
 
 All conversations take place in ChatGPT, where you send messages and read replies. When ChatGPT calls DeskChatGPT, it runs the task within the permissions set on your Mac and returns the tool result to ChatGPT.
 
-In DeskChatGPT, you grant folder access and approve file changes. Activity shows the operations performed on your Mac. You can view the full conversation in ChatGPT.
+In DeskChatGPT, you manage folder access. Activity shows the operations performed on your Mac. You can view the full conversation in ChatGPT.
 
 ## 1. Install and open DeskChatGPT
 
@@ -22,9 +22,9 @@ Open Connection settings and enter the Tunnel ID. Paste the runtime key only int
 
 Open [ChatGPT Plugins](https://chatgpt.com/plugins) in the associated workspace. Add a custom MCP server called DeskChatGPT, select the Tunnel connection and the same Tunnel ID. Local folder and write access are still controlled by the Mac app. Choose the tool in Chat mode using `@`.
 
-## 5. Grant a folder, starting read-only
+## 5. Authorize a folder
 
-In Workbench, choose Add folder and select a disposable test directory without sensitive data. Read-only is the safer default. Use per-change approval if you want to modify files; direct read/write does not require each change to be confirmed.
+In Workbench, choose Add folder, select a disposable test directory without sensitive data, and confirm on your Mac. New folders have direct read/write access by default, allowing files to be created, edited, moved, and deleted. To allow reads only, choose **Disable write access** under **Manage permissions**.
 
 ## 6. Read and edit a test file
 
@@ -32,7 +32,7 @@ Create `README.md` in your test folder and ask:
 
 > Use DeskChatGPT to read README.md from my test folder and show me its contents.
 
-For an edit, ask ChatGPT to prepare a change, review the path and diff in the local app, approve it, and then continue in the original conversation. Deleted files do not go to Trash.
+Ask ChatGPT to edit the test file and check the result in Activity. Direct read/write access lets edits proceed without another confirmation. Deleted files do not go to Trash.
 
 ## 7. Review activity and revoke access
 
