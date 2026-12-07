@@ -39,3 +39,14 @@ For an edit, ask ChatGPT to prepare a change, review the path and diff in the lo
 Use Activity to inspect operations and outcomes. In Workbench, adjust or remove folder permissions. Connection, terminal, browser, and desktop capabilities are managed separately.
 
 See [Permissions and security](safety.md) and [Data and privacy](privacy.md) for limitations.
+
+## Install the Chrome extension
+
+You need DeskChatGPT v0.5.0 or later and Chrome 116 or later.
+
+1. Download `DeskChatGPT-Browser-0.3.0.zip` from the [v0.5.0 release](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0) and extract it to a folder you can keep.
+2. In DeskChatGPT, open **Connection settings → Install Chrome extension**, choose **Register local connection**, and make sure **Browser** access is enabled for that connection.
+3. In Chrome, open `chrome://extensions`, turn on **Developer mode**, and choose **Load unpacked**. Select the extracted folder containing `manifest.json`.
+4. Click the DeskChatGPT toolbar icon on each tab you want to authorize. Right-click the icon to stop control of that tab.
+
+ChatGPT can switch between authorized tabs, read page contents, click, type, navigate within the same origin, and take screenshots. Page text and screenshots may be returned to ChatGPT as tool results.

@@ -39,3 +39,14 @@
 在「操作记录」检查改动和回执；在工作台找到目录，使用「管理权限」调整读写权限或「停止访问此目录」。如需停止 Tunnel，在「连接设置」操作。终端、浏览器、桌面权限是独立开关，不能用目录授权代替。
 
 详细规则见 [授权与安全](safety.md) 和 [数据与隐私](privacy.md)。
+
+## 安装 Chrome 扩展
+
+需要 DeskChatGPT v0.5.0 或更新版本，以及 Chrome 116 或更新版本。
+
+1. 在 [v0.5.0 发布页](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0) 下载 `DeskChatGPT-Browser-0.3.0.zip`，解压到固定位置。
+2. 在 DeskChatGPT 的「连接设置」打开「安装 Chrome 扩展」，点「注册本机连接」，并确认该连接的「浏览器」权限已开启。
+3. 在 Chrome 打开 `chrome://extensions`，开启「开发者模式」，点「加载已解压的扩展程序」，选择含 `manifest.json` 的解压目录。
+4. 在要操作的标签页点一次 DeskChatGPT 工具栏图标。切换到其他要授权的标签页后，同样点一次。右键图标可以停止操作该标签页。
+
+授权后，ChatGPT 可以切换已授权标签页、读取内容、点击、输入、在同一站点内导航及截图。页面文字和截图可能作为工具结果发送到 ChatGPT。

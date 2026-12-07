@@ -1,5 +1,21 @@
 # 更新日志
 
+## [v0.5.0](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0)
+
+### 新增
+
+- Chrome 扩展支持切换已授权的现有标签页，读取页面、点击、输入、同源导航和截图。
+- DeskChatGPT 菜单新增「检查更新」，发现新版本时可打开 GitHub 发布页。
+
+### 修复
+
+- 修复从菜单刷新界面后可能出现白屏的问题。
+- Chrome 扩展安装弹窗提供发布页下载入口和「注册本机连接」，移除 App 内部目录路径。
+
+### 安装包
+
+- Apple 芯片 DMG、Intel DMG、Chrome 扩展 ZIP 和 SHA-256 校验文件在同一个发布页。扩展需要 Chrome 116 或更新版本，下载后通过开发者模式加载解压目录。
+
 ## [v0.4.9](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.9)
 
 ### 修复

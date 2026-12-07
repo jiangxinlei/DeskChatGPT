@@ -24,19 +24,20 @@ DeskChatGPT 是 ChatGPT 的 Mac 本机执行工具。你在 ChatGPT 的 Chat 或
 - **支持 Chat 和 Dot**：在 ChatGPT 工作区配置 DeskChatGPT 后，可在 Chat 和 Dot 模式使用已授权的本机工具。
 - **文件与项目**：浏览目录、搜索文件、读取内容；创建、修改、移动、删除文件，支持批量改动、差异确认及适用的恢复操作。
 - **终端与 Git**：执行命令、构建和测试，查看输出与状态，按需停止任务。默认使用受保护执行，需要运行 SwiftPM、Xcode 等工具时，可在 Mac 上确认启用原生执行。
-- **独立浏览器**：打开和阅读网页，点击、填写表单及截图。
+- **浏览器操作**：可打开独立浏览器，也可通过 Chrome 扩展切换获准的已登录标签页，读取页面、点击、输入和截图。
 - **桌面控制**：查看和打开应用，截图、操作鼠标与键盘，需获得 macOS 系统授权。
 - **灵活的权限管理**：目录可设为只读或直接读写；终端、浏览器与桌面能力分别授权。
 - **操作记录**：查看任务状态、文件变更和执行回执，方便核对结果和排查问题。
 
 ## 下载
 
-macOS 安装包适用于 macOS 26 及以上版本。[v0.4.9 发布说明和 SHA-256 校验文件](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.4.9)
+macOS 安装包适用于 macOS 26 及以上版本。[v0.5.0 发布说明和 SHA-256 校验文件](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0)
 
 | 系统 | 架构 | 安装包 |
 | --- | --- | --- |
-| macOS | Apple Silicon（arm64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.9/DeskChatGPT-0.4.9-macos-arm64.dmg) |
-| macOS | Intel（x64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.4.9/DeskChatGPT-0.4.9-macos-x64.dmg) |
+| macOS | Apple Silicon（arm64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.0/DeskChatGPT-0.5.0-macos-arm64.dmg) |
+| macOS | Intel（x64） | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.0/DeskChatGPT-0.5.0-macos-x64.dmg) |
+| Chrome 扩展 | Chrome 116 及以上 | [ZIP](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.0/DeskChatGPT-Browser-0.3.0.zip) · [安装步骤](docs/zh/start.md#安装-chrome-扩展) |
 
 ## 使用
 
