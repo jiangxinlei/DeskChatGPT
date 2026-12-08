@@ -1,5 +1,17 @@
 # 更新日志
 
+## [v0.5.1](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.1)
+
+### 改进
+
+- Chrome 扩展 0.4.0 自动发现符合网站访问权限的已加载标签页，切换、读取和操作标签页无需逐页点击扩展图标。
+- 支持同时登记更多 Chrome 标签页，修复已有标签页较多时，部分页面因 12 个登记名额已满而无法使用的问题。
+- 保留当前连接的「浏览器」权限开关，并支持通过扩展菜单停止操作单个标签页。
+
+### 安装包
+
+- 同一发布页提供 Apple 芯片和 Intel 版 DMG、Chrome 扩展 ZIP 及 SHA-256 校验文件。
+
 ## [v0.5.0](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0)
 
 ### 新增

@@ -42,13 +42,13 @@
 
 ## 安装 Chrome 扩展
 
-DeskChatGPT 的独立浏览器会打开新会话，使用独立的 Cookie 和登录状态，无需安装扩展。v0.5.0 新增的 Chrome 扩展用于操作你日常 Chrome 中已有的标签页，并沿用该标签页的登录状态。
+DeskChatGPT 的独立浏览器会打开新会话，使用独立的 Cookie 和登录状态，无需安装扩展。Chrome 扩展用于操作日常 Chrome 已打开的标签页，并沿用该标签页的登录状态。
 
-安装扩展需要 DeskChatGPT v0.5.0 或更新版本，以及 Chrome 116 或更新版本。
+以下步骤需要 DeskChatGPT v0.5.1、Chrome 扩展 0.4.0 和 Chrome 116 或更新版本。
 
-1. 在 [v0.5.0 发布页](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0) 下载 `DeskChatGPT-Browser-0.3.0.zip`，解压到固定位置。
+1. 下载 `DeskChatGPT-Browser-0.4.0.zip`，解压到固定位置。[v0.5.1 发布页](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.1)
 2. 在 DeskChatGPT 的「连接设置」打开「安装 Chrome 扩展」，点「注册本机连接」，并确认该连接的「浏览器」权限已开启。
 3. 在 Chrome 打开 `chrome://extensions`，开启「开发者模式」，点「加载已解压的扩展程序」，选择含 `manifest.json` 的解压目录。
-4. 在要操作的标签页点一次 DeskChatGPT 工具栏图标。切换到其他要授权的标签页后，同样点一次。右键图标可以停止操作该标签页。
+4. 在 ChatGPT 的 Chat 模式选择 DeskChatGPT，指明要操作的 Chrome 标签页。扩展会自动发现符合网站访问权限的已加载页面，无需逐页点击工具栏图标。
 
-授权后，ChatGPT 可以切换已授权标签页、读取内容、点击、输入、在同一站点内导航及截图。页面文字和截图可能作为工具结果发送到 ChatGPT。
+ChatGPT 可以切换标签页、读取内容、点击、输入、在同一站点内导航及截图。扩展安装时会请求网站访问权限，页面文字和截图可能作为工具结果发送给 ChatGPT。右键扩展图标可停止操作当前标签页。在 DeskChatGPT 的「连接设置」关闭「浏览器」，可撤销当前连接的浏览器访问。

@@ -42,13 +42,13 @@ See [Permissions and security](safety.md) and [Data and privacy](privacy.md) for
 
 ## Install the Chrome extension
 
-DeskChatGPT’s isolated browser starts a fresh session with its own cookies and sign-in state and works without the extension. The Chrome extension introduced in v0.5.0 works with existing tabs in your usual Chrome session and uses their current sign-in state.
+DeskChatGPT’s isolated browser starts a fresh session with its own cookies and sign-in state and works without the extension. The Chrome extension works with existing tabs in your usual Chrome session and uses their current sign-in state.
 
-To install the extension, you need DeskChatGPT v0.5.0 or later and Chrome 116 or later.
+These steps use DeskChatGPT v0.5.1, Chrome extension 0.4.0, and Chrome 116 or later.
 
-1. Download `DeskChatGPT-Browser-0.3.0.zip` from the [v0.5.0 release](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0) and extract it to a folder you can keep.
+1. Download `DeskChatGPT-Browser-0.4.0.zip` and extract it to a folder you can keep. [v0.5.1 release](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.1)
 2. In DeskChatGPT, open **Connection settings → Install Chrome extension**, choose **Register local connection**, and make sure **Browser** access is enabled for that connection.
 3. In Chrome, open `chrome://extensions`, turn on **Developer mode**, and choose **Load unpacked**. Select the extracted folder containing `manifest.json`.
-4. Click the DeskChatGPT toolbar icon on each tab you want to authorize. Right-click the icon to stop control of that tab.
+4. Select DeskChatGPT in ChatGPT Chat mode and specify the Chrome tab you want to work with. The extension automatically discovers loaded pages allowed by its site access. You can leave the toolbar icon alone when switching tabs.
 
-ChatGPT can switch between authorized tabs, read page contents, click, type, navigate within the same origin, and take screenshots. Page text and screenshots may be returned to ChatGPT as tool results.
+ChatGPT can switch tabs, read page contents, click, type, navigate within the same origin, and take screenshots. The extension requests website access at installation. Page text and screenshots may be returned to ChatGPT as tool results. Right-click the extension icon to stop control of the current tab. Turn off **Browser** in DeskChatGPT’s **Connection settings** to revoke browser access for that connection.

@@ -25,20 +25,20 @@ DeskChatGPT is a tool for running local tasks on your Mac from ChatGPT. You conv
 - **Files and projects:** Browse folders, search and read files, create, edit, move, delete, and perform batch changes with review and supported recovery.
 - **Terminal and Git:** Run commands, builds, and tests, inspect task output and status, and stop running tasks. Protected execution is the default. Native execution for tools such as SwiftPM and Xcode requires confirmation on your Mac.
 - **Isolated browser:** Open a fresh browsing session with its own cookies and sign-in state. No extension is required.
-- **Chrome extension (new in v0.5.0):** Work in tabs you already have open and authorize in your usual Chrome session, including signed-in tabs. Switch tabs, read, click, type, navigate within the same origin, and capture screenshots.
+- **Chrome extension.** Install the extension and enable Browser access for your connection to work with eligible open tabs in your usual Chrome session, using your existing sign-ins. Switch tabs, read, click, type, navigate within the same origin, and capture screenshots.
 - **Desktop control:** List and open apps, capture screens, and interact with windows using macOS permissions.
 - **Flexible permissions:** Set folders to read-only or direct read/write. Grant Terminal, browser, and desktop access separately.
 - **Activity history:** Review task states, file changes, and execution receipts.
 
 ## Download
 
-The macOS installers require macOS 26 or later. [v0.5.0 release notes and SHA-256 checksums](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.0)
+The macOS installers require macOS 26 or later. [v0.5.1 release notes and SHA-256 checksums](https://github.com/jiangxinlei/DeskChatGPT/releases/tag/v0.5.1)
 
 | Platform | Architecture | Package |
 | --- | --- | --- |
-| macOS | Apple Silicon (arm64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.0/DeskChatGPT-0.5.0-macos-arm64.dmg) |
-| macOS | Intel (x64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.0/DeskChatGPT-0.5.0-macos-x64.dmg) |
-| Chrome extension | Chrome 116 or later | [ZIP](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.0/DeskChatGPT-Browser-0.3.0.zip) · [Installation](docs/en/start.md#install-the-chrome-extension) |
+| macOS | Apple Silicon (arm64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.1/DeskChatGPT-0.5.1-macos-arm64.dmg) |
+| macOS | Intel (x64) | [DMG](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.1/DeskChatGPT-0.5.1-macos-x64.dmg) |
+| Chrome extension | Chrome 116 or later | [ZIP](https://github.com/jiangxinlei/DeskChatGPT/releases/download/v0.5.1/DeskChatGPT-Browser-0.4.0.zip) · [Installation](docs/en/start.md#install-the-chrome-extension) |
 
 ## Usage
 
